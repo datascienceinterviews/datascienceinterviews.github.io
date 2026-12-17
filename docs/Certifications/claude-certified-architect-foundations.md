@@ -8,6 +8,7 @@ last_reviewed: 2026-09-23
 
 According to the [official exam guide](https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542750%2FClaude+Certified+Architect+%E2%80%93+Foundations+Exam+Guide.pdf), CCAR-F validates that you can "make informed decisions about tradeoffs when implementing real-world solutions with Claude", and it tests foundational knowledge across Claude Code, the Claude Agent SDK, the Claude API and the Model Context Protocol (MCP). Its 60 items are scenario-based: you see 4 scenarios drawn from a bank of 6, and each one presents a production context that frames a set of questions. This page follows the guide's Version 1.0 (effective July 2026) objective by objective, with the decision rule behind each one and Anthropic's own sample questions.
 
+- [aicertexams.com CCAR-F Practice Test](https://aicertexams.com/claude-certification-practice-test): free scenario-based practice bank (20 free questions, no sign-up), scaled 100-1000 scoring, [CCAR-F study guide](https://aicertexams.com/claude-certified-architect-study-guide)
 !!! abstract "The contract"
 
     **After this page you can:**
